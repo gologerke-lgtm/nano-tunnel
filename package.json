@@ -1,0 +1,13 @@
+{
+  "name": "nano-tunnel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency HTTP reverse proxy, path router, rate limiter, and live traffic inspector",
+  "bin": {
+    "nanotunnel": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js start",
+    "test": "node --test tests/*.test.js"
+  }
+}
